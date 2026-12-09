@@ -195,7 +195,8 @@ export default function ContactoPage() {
                   </div>
                   <div>
                     <p style={{ fontWeight: 600, fontSize: '0.9rem', color: 'var(--text)', margin: '0 0 2px' }}>Ubicación</p>
-                    <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.6 }}>Alcalá de Henares, Madrid · Online en toda España</p>
+                    <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.6 }}>Calle Senda de la Cultura, 7 – 1B, 28806 Alcalá de Henares (Madrid) · Online en toda España</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Calle+Senda+de+la+Cultura+7%2C+28806+Alcal%C3%A1+de+Henares" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', marginTop: '6px', fontSize: '0.8rem', fontWeight: 600, color: 'var(--accent)', textDecoration: 'none' }}>Cómo llegar →</a>
                   </div>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
