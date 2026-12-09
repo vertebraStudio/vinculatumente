@@ -13,65 +13,13 @@ const icons = {
   briefcase: svg(<><rect x="2" y="7" width="20" height="14" rx="2" /><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /><line x1="12" y1="12" x2="12" y2="12.01" /><path d="M2 12h20" /></>),
 };
 
-const items = [
-  {
-    icon: 'heart',
-    label: 'Sexología, Terapia de Pareja y Vínculos',
-    items: [
-      { title: 'Especialización en Sexología y Sexualidad Humana', desc: 'Aplicada a la terapia sexual individual, educación afectivo-sexual y promoción de la sexualidad positiva.' },
-      { title: 'Curso específico en Eyaculación Precoz', desc: 'Orientado al abordaje clínico y la mejora de la autoestima sexual.' },
-      { title: 'Terapia de Pareja e Intervención ante celopatías e infidelidades', desc: 'Especialización para la resolución de conflictos vinculares, mejora de la comunicación y la intimidad.' },
-      { title: 'Mediación en conflictos familiares y con adolescentes', desc: 'Formación orientada a mejorar la convivencia, la comunicación efectiva y la gestión de crisis en el hogar.' },
-      { title: 'Prevención Combinada del VIH (PrEP)', desc: 'Formación enfocada en la psicoeducación y la sexualidad informada y segura.' },
-    ],
-  },
-  {
-    icon: 'shield',
-    label: 'Trauma, Violencia y Psicología Forense',
-    items: [
-      { title: 'Terapia EMDR (Nivel I y II)', desc: 'Especialización fundamental para la intervención en trauma complejo, trauma relacional y desensibilización de experiencias traumáticas adultas e infantiles.' },
-      { title: 'Intervención en Abuso Sexual Infantil (ASI) y Certificado Barnahus', desc: 'Formación aplicada para la prevención, detección y tratamiento de la violencia sexual en la infancia.' },
-      { title: 'Intervención en Mujeres Víctimas de Violencia de Género (VG)', desc: 'Especialización para la evaluación, acompañamiento emocional e impacto psicológico de la violencia.' },
-      { title: 'Psicología Forense', desc: 'Curso de elaboración de informes periciales y forenses, aplicado a contextos de violencia de género y evaluaciones clínicas integrales.' },
-    ],
-  },
-  {
-    icon: 'sparkle',
-    label: 'Salud Mental Clínica y Trastornos',
-    items: [
-      { title: 'Técnico Especialista en TCA (Trastornos de la Conducta Alimentaria)', desc: 'Aplicado para la detección temprana, evaluación y tratamiento cognitivo-conductual.' },
-      { title: 'Trastornos Psicóticos y Psicofarmacología', desc: 'Curso enfocado en la psicoeducación para familias, cuidadores y el manejo de primeros episodios psicóticos.' },
-      { title: 'Prevención de la autolesión y el suicidio', desc: 'Formación orientada a la evaluación del riesgo suicida, empoderamiento social y derivación.' },
-      { title: 'Evaluación Clínica y Terapia Cognitivo-Conductual (TCC)', desc: 'Base metodológica para el diagnóstico diferencial, reestructuración cognitiva y tratamiento de la ansiedad, estrés y bajo estado de ánimo.' },
-    ],
-  },
-  {
-    icon: 'floret',
-    label: 'Diversidad y Transiciones Vitales',
-    items: [
-      { title: 'Psicología Afirmativa LGTBI+', desc: 'Especialidad para acompañar a personas en su identidad, orientación o expresión de género, creando un espacio de consulta seguro y promoviendo la inclusión en empresas y colegios.' },
-      { title: 'Acompañamiento Perinatal y Transiciones', desc: 'Formación especializada en "Mapaternidad", abordaje de la menopausia, competencias en lactancia inducida y procesos reproductivos no normativos.' },
-    ],
-  },
-  {
-    icon: 'briefcase',
-    label: 'Psicología Laboral, Organizacional y Desarrollo Personal',
-    items: [
-      { title: 'Prevención del Acoso Laboral (Mobbing) y Micromachismos', desc: 'Especialización orientada a intervenir sobre el clima laboral y ofrecer estrategias de afrontamiento en entornos de trabajo.' },
-      { title: 'Planes de Igualdad en Empresas y Perspectiva de Género', desc: 'Formación para la implementación práctica y legal de políticas de equidad en las plantillas y la dirección.' },
-      { title: 'Mindfulness, Work-Life Balance y Resiliencia', desc: 'Herramientas aplicadas para la gestión del estrés crónico, la prevención del burnout y el fomento del autocontrol emocional.' },
-      { title: 'Liderazgo e Inteligencia Emocional', desc: 'Formación aplicada para mandos intermedios y directivos.' },
-      { title: 'Comunicación Efectiva, Negociación y Resolución de Problemas', desc: 'Especialización transversal para mejorar las "soft skills" tanto en reorientación laboral como en conflictos relacionales.' },
-    ],
-  },
-];
-
-export default function FormationAccordion() {
+// Las secciones llegan de cada ficha: [{ icon, label, items: [{ title, desc }] }]
+export default function FormationAccordion({ sections }) {
   const [expanded, setExpanded] = useState(0);
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-      {items.map(({ icon, label, items: subitems }, idx) => (
+      {sections.map(({ icon, label, items: subitems }, idx) => (
         <div
           key={idx}
           style={{

@@ -5,7 +5,7 @@ import Image from 'next/image';
 
 export const metadata = {
   title: 'Equipo | Vincula Tu Mente',
-  description: 'Conoce al equipo de Vincula Tu Mente: profesionales especializados en psicología y sexología. María Villalba, psicóloga general sanitaria y sexóloga colegiada en Alcalá de Henares y online.',
+  description: 'Conoce al equipo de Vincula Tu Mente: María Villalba, psicóloga general sanitaria y sexóloga, y José Carlos Expósito, psicólogo y sexólogo. Alcalá de Henares y online.',
   alternates: { canonical: 'https://vinculatumente.es/equipo' },
 };
 
@@ -18,6 +18,16 @@ const equipo = [
     photo: '/media/maria-villalba-perfil.jpg',
     bio: 'Acompaña a personas adultas, parejas, niñas, niños y adolescentes desde una perspectiva integradora, cercana y basada en el conocimiento científico.',
     especialidades: ['Ansiedad y gestión emocional', 'Relaciones y vínculos', 'Trauma y EMDR', 'Sexología y terapia de pareja', 'Diversidad LGTBI+'],
+  },
+  {
+    slug: 'jose-carlos-exposito',
+    name: 'José Carlos Expósito',
+    title: 'Psicólogo y sexólogo',
+    colegiada: 'N.º Colegiado M-43582',
+    photo: '/media/jose-carlos-exposito-perfil.jpg',
+    photoPosition: 'center 5%', // su cabeza queda más arriba en la foto
+    bio: 'Participa en actividades de educación afectivo-sexual y orientación educativa no sanitaria, desde una perspectiva cercana y libre de juicios.',
+    especialidades: ['Educación afectivo-sexual', 'Orientación educativa', 'Talleres'],
   },
 ];
 
@@ -49,7 +59,7 @@ export default function EquipoPage() {
                       src={p.photo}
                       alt={p.name}
                       fill
-                      style={{ objectFit: 'cover', objectPosition: 'center 20%' }}
+                      style={{ objectFit: 'cover', objectPosition: p.photoPosition || 'center 20%' }}
                       sizes="(max-width: 600px) 100vw, 420px"
                     />
                   </div>
