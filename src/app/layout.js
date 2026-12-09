@@ -30,8 +30,10 @@ const playfair = Playfair_Display({
 // ============================================================
 export const metadata = {
   metadataBase: new URL("https://vinculatumente.es"),
-  title: "Vincula Tu Mente | Psicóloga General Sanitaria y Sexóloga en Alcalá de Henares y Online | María Villalba",
-  description: "Terapia psicológica en Alcalá de Henares y online con María Villalba, psicóloga general sanitaria y sexóloga. Ansiedad, relaciones y pareja, trauma y apego, infanto-juvenil y sexualidad. Pide tu primera cita.",
+  // Título corto y sin nombres propios: si es largo, Google enseña solo un
+  // trozo y llegó a mostrar «María Villalba» (la clienta quiere imagen de centro).
+  title: "Vincula Tu Mente | Psicología Sanitaria y Sexología en Alcalá de Henares",
+  description: "Vincula Tu Mente: psicología sanitaria y sexología en Alcalá de Henares y online. Terapia para adultos, parejas, infancia y adolescencia: ansiedad, relaciones, trauma y apego, y sexualidad.",
   keywords: [
     "psicóloga Alcalá de Henares",
     "psicóloga general sanitaria Alcalá de Henares",
@@ -81,13 +83,22 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Psychologist",
-    "name": "Vincula Tu Mente — María Villalba",
+  // Datos para Google. MedicalBusiness porque "Psychologist" no existe en
+  // schema.org (Google lo ignoraba). El WebSite le da el nombre del sitio
+  // («Vincula Tu Mente» en vez de «vinculatumente.es» en los resultados).
+  const negocio = {
+    "@type": "MedicalBusiness",
+    "@id": "https://vinculatumente.es/#negocio",
+    "name": "Vincula Tu Mente",
     "image": "https://vinculatumente.es/media/vinculatumenteLogo.jpg",
-    "@id": "https://vinculatumente.es",
+    "logo": "https://vinculatumente.es/media/vinculatumenteLogo.jpg",
     "url": "https://vinculatumente.es",
+    "founder": {
+      "@type": "Person",
+      "name": "María Villalba",
+      "jobTitle": "Psicóloga General Sanitaria y Sexóloga",
+      "url": "https://vinculatumente.es/equipo/maria-villalba"
+    },
     "telephone": "+34 604 80 72 00",
     "email": "info@vinculatumente.com",
     "priceRange": "65 € - 75 €",
@@ -120,6 +131,22 @@ export default function RootLayout({ children }) {
         "closes": "21:00"
       }
     ]
+  };
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://vinculatumente.es/#web",
+        "name": "Vincula Tu Mente",
+        "alternateName": "vinculatumente.es",
+        "url": "https://vinculatumente.es/",
+        "inLanguage": "es-ES",
+        "publisher": { "@id": "https://vinculatumente.es/#negocio" }
+      },
+      negocio,
+    ],
   };
 
   return (
