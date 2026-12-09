@@ -51,7 +51,7 @@ const perfil = {
     <>Soy <strong>psicólogo y sexólogo</strong>, con formación en sexualidad humana, relaciones afectivas y diferentes áreas de la psicología. Mi enfoque integra la escucha, el respeto a la diversidad y el conocimiento científico para favorecer una comprensión informada de la sexualidad y las relaciones.</>,
     <>En Vincula Tu Mente participo en <strong>actividades de educación afectivo-sexual y orientación educativa no sanitaria</strong>, desde una perspectiva cercana y libre de juicios. Las consultas de evaluación y tratamiento psicológico sanitario son atendidas por profesionales habilitados.</>,
   ],
-  accion: { href: '/talleres', label: 'Ver talleres' },
+  accion: { href: '/contacto', label: 'Reservar sesión' },
   formacion: {
     titulo: 'Una base académica sólida al servicio del bienestar',
     textos: [
@@ -68,9 +68,9 @@ const perfil = {
     secciones: areasJoseCarlos,
   },
   cierre: {
-    titulo: '¿Te interesa una actividad de educación afectivo-sexual?',
-    texto: 'Escríbenos y te contamos las actividades y talleres disponibles.',
-    accion: { href: '/talleres', label: 'Ver talleres' },
+    titulo: '¿Quieres empezar?',
+    texto: 'Reserva una primera consulta sin compromiso. Presencial en Alcalá de Henares u online desde cualquier punto de España.',
+    accion: { href: '/contacto', label: 'Reservar sesión' },
   },
 };
 
