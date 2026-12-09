@@ -50,7 +50,8 @@ export default function TraumaApegoPage() {
           herramientas={herramientas}
           ctaNote="Trabajo presencial en Alcalá de Henares y online en toda España, valorando la modalidad más adecuada según el proceso terapéutico."
           precios={[
-            ["Sesión individual", "1h", "50 €"],
+            ["Sesión individual", "1h", "65 €"],
+            ["Bono de sesiones", "1h", "A consultar"],
           ]}
         />
       </main>

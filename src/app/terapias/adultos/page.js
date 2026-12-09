@@ -55,7 +55,8 @@ export default function AdultosPage() {
           herramientas={herramientas}
           ctaNote="Disponible en modalidad presencial en Alcalá de Henares y online en toda España."
           precios={[
-            ["Sesión individual", "1h", "50 €"],
+            ["Sesión individual", "1h", "65 €"],
+            ["Bono de sesiones", "1h", "A consultar"],
           ]}
         />
       </main>

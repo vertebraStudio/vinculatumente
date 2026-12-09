@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     question: "¿Qué precio tienen las sesiones?",
-    answer: "Escríbenos por WhatsApp o email y te informamos de las tarifas actualizadas y de las modalidades disponibles según lo que necesites."
+    answer: "La sesión individual cuesta 65 € y la de pareja, 75 €. También tenemos bonos de varias sesiones: escríbenos por WhatsApp o email y te informamos de las modalidades disponibles."
   },
 ];
 

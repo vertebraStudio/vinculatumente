@@ -50,8 +50,9 @@ export default function SexologiaPage() {
           herramientas={herramientas}
           ctaNote="Consulta sexológica presencial en Alcalá de Henares y online en toda España."
           precios={[
-            ["Sesión individual", "1h", "50 €"],
-            ["Sesión de pareja", "1h", "65 €"],
+            ["Sesión individual", "1h", "65 €"],
+            ["Sesión de pareja", "1h", "75 €"],
+            ["Bono de sesiones", "1h", "A consultar"],
           ]}
         />
       </main>

@@ -88,7 +88,7 @@ export default function RootLayout({ children }) {
     "url": "https://vinculatumente.es",
     "telephone": "+34 604 80 72 00",
     "email": "info@vinculatumente.com",
-    "priceRange": "€€",
+    "priceRange": "65 € - 75 €",
     "areaServed": "ES",
     "address": {
       "@type": "PostalAddress",
