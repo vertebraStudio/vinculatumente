@@ -30,7 +30,7 @@ const playfair = Playfair_Display({
 // ============================================================
 export const metadata = {
   metadataBase: new URL("https://vinculatumente.es"),
-  title: "Psicóloga en Alcalá de Henares | Psicología sanitaria y terapia online | Vincula Tu Mente",
+  title: "Vincula Tu Mente | Psicóloga General Sanitaria y Sexóloga en Alcalá de Henares y Online | María Villalba",
   description: "Terapia psicológica en Alcalá de Henares y online con María Villalba, psicóloga general sanitaria y sexóloga. Ansiedad, relaciones y pareja, trauma y apego, infanto-juvenil y sexualidad. Pide tu primera cita.",
   keywords: [
     "psicóloga Alcalá de Henares",
