@@ -4,7 +4,7 @@ import TherapyHero from "@/components/TherapyHero";
 import TherapyBody from "@/components/TherapyBody";
 
 export const metadata = {
-  title: "Relaciones y vínculos | Vincula Tu Mente | Psicóloga en Alcalá de Henares",
+  title: "Terapia de pareja y relaciones en Alcalá de Henares y online | Vincula Tu Mente",
   description: "Terapia de relaciones y vínculos en Alcalá de Henares y online. Aprende a vincularte de forma sana, pon límites y construye relaciones conscientes con María Villalba.",
 };
 

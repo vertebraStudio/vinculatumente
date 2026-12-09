@@ -47,8 +47,8 @@ export default async function Home() {
           <div className="container">
             <div className="terapia-intro-grid">
               <div className="therapy-text">
-                <span className="eyebrow eyebrow-section"><span className="eyebrow-line" /><span className="eyebrow-ic">{lineIcons.heart}</span> Psicología y Sexología</span>
-                <h2 className="section-title therapy-title">Áreas de intervención</h2>
+                <span className="eyebrow eyebrow-section"><span className="eyebrow-line" /><span className="eyebrow-ic">{lineIcons.heart}</span> Áreas de intervención</span>
+                <h2 className="section-title therapy-title">Psicología sanitaria y terapia en Alcalá de Henares</h2>
                 <p>Acompañamos a <strong>comprender, aceptar y vivir relaciones más sanas y conscientes</strong>, integrando lo emocional y lo sexual como parte de un mismo bienestar.</p>
                 <p>Cada proceso es único. Partimos de la historia y los objetivos de cada persona para diseñar un acompañamiento personalizado, con herramientas prácticas aplicables en la vida cotidiana.</p>
                 <p>Atención <strong>presencial en Alcalá de Henares</strong> y <strong>online</strong> desde cualquier punto de España, con la misma cercanía, rigor y confidencialidad.</p>

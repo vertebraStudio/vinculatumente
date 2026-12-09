@@ -4,7 +4,7 @@ import TherapyHero from "@/components/TherapyHero";
 import TherapyBody from "@/components/TherapyBody";
 
 export const metadata = {
-  title: "Sexología | Vincula Tu Mente | Sexóloga en Alcalá de Henares",
+  title: "Sexóloga en Alcalá de Henares | Terapia sexual y de pareja | Vincula Tu Mente",
   description: "Terapia sexológica en Alcalá de Henares y online. Sexualidad, deseo, placer, disfunciones, identidad y educación sexual desde el respeto, con María Villalba.",
 };
 

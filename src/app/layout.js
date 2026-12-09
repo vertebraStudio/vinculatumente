@@ -30,10 +30,12 @@ const playfair = Playfair_Display({
 // ============================================================
 export const metadata = {
   metadataBase: new URL("https://vinculatumente.es"),
-  title: "Vincula Tu Mente | Psicóloga y Sexóloga en Alcalá de Henares y Online | María Villalba",
-  description: "María Villalba, psicóloga y sexóloga en Alcalá de Henares y online en toda España. Especialista en relaciones y vínculos, infanto-juvenil, trauma y apego, y sexología. Pide tu cita.",
+  title: "Psicóloga en Alcalá de Henares | Psicología sanitaria y terapia online | Vincula Tu Mente",
+  description: "Terapia psicológica en Alcalá de Henares y online con María Villalba, psicóloga general sanitaria y sexóloga. Ansiedad, relaciones y pareja, trauma y apego, infanto-juvenil y sexualidad. Pide tu primera cita.",
   keywords: [
     "psicóloga Alcalá de Henares",
+    "psicóloga general sanitaria Alcalá de Henares",
+    "terapia psicológica Alcalá de Henares",
     "sexóloga Alcalá de Henares",
     "psicóloga online España",
     "sexóloga online",
@@ -52,7 +54,7 @@ export const metadata = {
     google: "tpG98MWpesP4v0TGkkXTfcNaBV2aXsC5KVbjCV8ZRDA",
   },
   openGraph: {
-    title: "Vincula Tu Mente | María Villalba · Psicóloga y Sexóloga en Alcalá de Henares",
+    title: "Vincula Tu Mente | Psicología sanitaria y terapia en Alcalá de Henares",
     description: "Un espacio seguro para comprenderte, aceptarte y vivir relaciones más sanas y conscientes. Consulta presencial en Alcalá de Henares y online en toda España.",
     url: "./",
     siteName: "Vincula Tu Mente",
@@ -69,7 +71,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Vincula Tu Mente | María Villalba · Psicóloga y Sexóloga",
+    title: "Vincula Tu Mente | Psicología sanitaria y terapia en Alcalá de Henares",
     description: "Un espacio seguro para comprenderte, aceptarte y vivir relaciones más sanas y conscientes. Alcalá de Henares y online en toda España.",
     images: ["/media/vinculatumenteLogo.jpg"],
   },

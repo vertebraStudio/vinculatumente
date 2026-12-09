@@ -4,7 +4,7 @@ import TherapyHero from "@/components/TherapyHero";
 import TherapyBody from "@/components/TherapyBody";
 
 export const metadata = {
-  title: "Psicología para adolescentes y adultos | Vincula Tu Mente | Alcalá de Henares y Online",
+  title: "Terapia psicológica para adultos y adolescentes en Alcalá de Henares | Vincula Tu Mente",
   description: "Acompañamiento psicológico para adolescentes y adultos en Alcalá de Henares y online. Ansiedad, autoestima, duelo, burnout, relaciones y bienestar emocional. María Villalba, psicóloga colegiada.",
   alternates: { canonical: "https://vinculatumente.es/terapias/adultos" },
 };

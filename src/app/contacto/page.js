@@ -5,8 +5,8 @@ import ContactBooking from "./ContactBooking";
 import Image from "next/image";
 
 export const metadata = {
-  title: "Contacto | Vincula Tu Mente | Psicóloga y Sexóloga en Alcalá de Henares y Online",
-  description: "Contacta con María Villalba, psicóloga y sexóloga en Alcalá de Henares y online. Reserva tu primera cita o resuelve tus dudas por WhatsApp, teléfono o email.",
+  title: "Contacto y citas | Psicóloga en Alcalá de Henares y online | Vincula Tu Mente",
+  description: "Pide tu cita con María Villalba, psicóloga general sanitaria y sexóloga en Alcalá de Henares y online. Reserva online o escríbenos por WhatsApp, teléfono o email.",
 };
 
 export default function ContactoPage() {

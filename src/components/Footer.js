@@ -34,7 +34,7 @@ export default function Footer() {
             <ul className="footer-nav-links">
               <li><Link href="/">Inicio</Link></li>
               <li><Link href="/equipo">Equipo</Link></li>
-              <li><Link href="/#terapias">Sesiones</Link></li>
+              <li><Link href="/#terapias">Terapia</Link></li>
               <li><Link href="/#compromiso">Cómo trabajamos</Link></li>
               <li><Link href="/talleres">Talleres</Link></li>
               <li><Link href="/blog">Blog</Link></li>

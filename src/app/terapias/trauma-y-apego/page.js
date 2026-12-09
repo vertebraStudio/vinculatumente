@@ -4,7 +4,7 @@ import TherapyHero from "@/components/TherapyHero";
 import TherapyBody from "@/components/TherapyBody";
 
 export const metadata = {
-  title: "Trauma y apego · EMDR | Vincula Tu Mente | Alcalá de Henares",
+  title: "Terapia de trauma y apego con EMDR en Alcalá de Henares | Vincula Tu Mente",
   description: "Terapia de trauma y apego con EMDR en Alcalá de Henares y online. Sana heridas, regula tus emociones y construye apegos seguros con María Villalba.",
 };
 

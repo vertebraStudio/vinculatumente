@@ -69,7 +69,7 @@ export default function Header({ solid = false }) {
             <li><Link href="/equipo" onClick={close}>Equipo</Link></li>
             <li className={`has-dropdown ${isMobileDropdownOpen ? 'mobile-dropdown-open' : ''}`}>
               <Link href="/#terapias" className="dropdown-trigger" onClick={handleDropdownClick}>
-                Sesiones <span className={`arrow ${isMobileDropdownOpen ? 'rotated' : ''}`}>▾</span>
+                Terapia <span className={`arrow ${isMobileDropdownOpen ? 'rotated' : ''}`}>▾</span>
               </Link>
               <div className="dropdown-card">
                 <div className="dropdown-inner">
