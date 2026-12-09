@@ -5,7 +5,7 @@ import Image from 'next/image';
 
 export const metadata = {
   title: 'Equipo | Vincula Tu Mente',
-  description: 'Conoce al equipo de Vincula Tu Mente: profesionales especializados en psicología y sexología. María Villalba, psicóloga y sexóloga colegiada en Alcalá de Henares y online.',
+  description: 'Conoce al equipo de Vincula Tu Mente: profesionales especializados en psicología y sexología. María Villalba, psicóloga general sanitaria y sexóloga colegiada en Alcalá de Henares y online.',
   alternates: { canonical: 'https://vinculatumente.es/equipo' },
 };
 
@@ -15,9 +15,9 @@ const equipo = [
     name: 'María Villalba',
     title: 'Psicóloga General Sanitaria y sexóloga',
     colegiada: 'N.º Colegiada M-43581',
-    photo: '/media/maria-profile-2.png',
-    bio: 'Especializada en relaciones humanas, desarrollo infanto-juvenil, trauma y apego. Trabaja desde una perspectiva integradora, cercana y rigurosa, integrando la salud emocional y sexual como parte de un mismo bienestar.',
-    especialidades: ['Sexología y Terapia de Pareja', 'Trauma y EMDR', 'Salud Mental Clínica', 'Diversidad LGTBI+', 'Psicología Laboral'],
+    photo: '/media/maria-villalba-perfil.jpg',
+    bio: 'Acompaña a personas adultas, parejas, niñas, niños y adolescentes desde una perspectiva integradora, cercana y basada en el conocimiento científico.',
+    especialidades: ['Ansiedad y gestión emocional', 'Relaciones y vínculos', 'Trauma y EMDR', 'Sexología y terapia de pareja', 'Diversidad LGTBI+'],
   },
 ];
 

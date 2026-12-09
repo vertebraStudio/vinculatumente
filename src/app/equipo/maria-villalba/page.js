@@ -5,8 +5,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export const metadata = {
-  title: 'María Villalba — Psicóloga y Sexóloga | Vincula Tu Mente',
-  description: 'Conoce a María Villalba, psicóloga y sexóloga colegiada (M-43581), especializada en relaciones, trauma, apego y sexología. Atención presencial en Alcalá de Henares y online en toda España.',
+  title: 'María Villalba, Psicóloga General Sanitaria y Sexóloga | Vincula Tu Mente',
+  description: 'María Villalba, psicóloga general sanitaria y sexóloga (M-43581). Acompaña a personas adultas, parejas, niñas, niños y adolescentes: ansiedad, relaciones, trauma y apego, y sexualidad. Presencial en Alcalá de Henares y online.',
   alternates: { canonical: 'https://vinculatumente.es/equipo/maria-villalba' },
 };
 
@@ -45,8 +45,8 @@ export default function MariaVillalbaPage() {
               <div className="mv-photo-col">
                 <div className="mv-photo-blob">
                   <Image
-                    src="/media/maria-profile-2.png"
-                    alt="María Villalba, psicóloga y sexóloga"
+                    src="/media/maria-villalba-perfil.jpg"
+                    alt="María Villalba, psicóloga general sanitaria y sexóloga"
                     fill
                     style={{ objectFit: 'cover', objectPosition: 'center 20%' }}
                     sizes="(max-width: 900px) 80vw, 420px"
@@ -56,14 +56,14 @@ export default function MariaVillalbaPage() {
               </div>
 
               <div className="mv-content-col">
-                <span className="mv-eyebrow">Psicóloga y Sexóloga</span>
+                <span className="mv-eyebrow">Psicóloga General Sanitaria y Sexóloga</span>
                 <h1 className="mv-name">María Villalba</h1>
                 <p className="mv-colegiada">N.º Colegiada M-43581 · Colegio Oficial de la Psicología de Madrid</p>
 
-                <p className="mv-bio">Soy <strong>psicóloga y sexóloga</strong> especializada en relaciones humanas, desarrollo infanto-juvenil, trauma y apego.</p>
-                <p className="mv-bio">Trabajo desde una perspectiva <strong>integradora, cercana, rigurosa y actual</strong>, orientada a ofrecer herramientas prácticas para relaciones más conscientes, una comunicación saludable y bienestar emocional en el día a día.</p>
-                <p className="mv-bio">Mi enfoque combina <strong>sensibilidad humana, estructura profesional y conocimiento científico</strong>, creando espacios seguros, respetuosos y libres de juicio.</p>
-                <p className="mv-bio">Creo que la salud mental y el bienestar sexual son <strong>igual de importantes</strong>, y que toda persona merece un lugar donde poder cuidarlos.</p>
+                <p className="mv-bio">Soy <strong>psicóloga general sanitaria y sexóloga</strong>. Acompaño a personas adultas, parejas, niñas, niños y adolescentes desde una perspectiva <strong>integradora, cercana y basada en el conocimiento científico</strong>.</p>
+                <p className="mv-bio">Trabajo con dificultades emocionales, ansiedad, relaciones y vínculos, trauma y apego, y sexualidad, adaptando el proceso a las necesidades de cada persona.</p>
+                <p className="mv-bio">Mi objetivo es ofrecer un <strong>espacio de escucha y confianza</strong> donde puedas comprender lo que estás viviendo y trabajar herramientas que favorezcan tu bienestar. La terapia se construye de forma conjunta, con respeto a tu historia, tu ritmo y tu diversidad.</p>
+                <p className="mv-bio">Atención presencial en Alcalá de Henares y online.</p>
 
                 <div className="mv-ctas">
                   <Link href="/contacto" className="mv-btn-primary">Reservar sesión</Link>

@@ -29,7 +29,7 @@ export default function AvisoLegalPage() {
                 <LegalTable rows={[
                   ["Titular", "María Villalba López"],
                   ["N.I.F.", "41618060C"],
-                  ["Número de colegiada", "M-43581 — Colegio Oficial de Psicólogos de Madrid"],
+                  ["Número de colegiada", "M-43581 — Colegio Oficial de la Psicología de Madrid"],
                   ["Domicilio profesional", "Calle Senda de la Cultura, 7 – 1B, 28806, Alcalá de Henares (Madrid)"],
                   ["Teléfono", "+34 604 80 72 00"],
                   ["Correo electrónico", "info@vinculatumente.com"],
