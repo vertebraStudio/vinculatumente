@@ -14,6 +14,16 @@ import {
 
 const SITE_URL = 'https://vinculatumente.es';
 
+// Cada categoría del blog lleva a su página de terapia (caja al final del post).
+const TERAPIA_POR_CATEGORIA = {
+  'sexologia':             { href: '/terapias/sexologia',             nombre: 'Sexología' },
+  'infanto-juvenil':       { href: '/terapias/infanto-juvenil',       nombre: 'Psicología infanto-juvenil' },
+  'relaciones-y-vinculos': { href: '/terapias/relaciones-y-vinculos', nombre: 'Relaciones y vínculos' },
+  'trauma-y-apego':        { href: '/terapias/trauma-y-apego',        nombre: 'Trauma y apego' },
+  'bienestar-emocional':   { href: '/terapias/adultos',               nombre: 'Psicología para adultos' },
+  'reflexiones':           { href: '/terapias/adultos',               nombre: 'Psicología para adultos' },
+};
+
 export async function generateStaticParams() {
   const slugs = await reader.collections.posts.list();
   return slugs.map((slug) => ({ slug }));
@@ -148,6 +158,19 @@ export default async function PostPage({ params }) {
                   </div>
                 )}
 
+                {(() => {
+                  const terapia = TERAPIA_POR_CATEGORIA[post.category] || TERAPIA_POR_CATEGORIA['bienestar-emocional'];
+                  return (
+                    <div className="post-therapy-cta">
+                      <div>
+                        <p className="ptc-title">¿Quieres que te acompañemos?</p>
+                        <p className="ptc-text">Si este tema te toca de cerca, podemos trabajarlo en consulta, de forma presencial en Alcalá de Henares u online.</p>
+                      </div>
+                      <Link href={terapia.href} className="ptc-link">Ver {terapia.nombre} →</Link>
+                    </div>
+                  );
+                })()}
+
                 <div className="post-author-card">
                   <Image src="/media/vinculatumenteLogo.jpg" alt="Vincula Tu Mente" width={72} height={72} className="pac-avatar" />
                   <div>
@@ -157,7 +180,7 @@ export default async function PostPage({ params }) {
                       Acompaño en relaciones y vínculos, infanto-juvenil, trauma y apego y
                       sexología. Alcalá de Henares y online en toda España.
                     </p>
-                    <Link href="/contacto/" className="pac-cta">Reservar mi cita →</Link>
+                    <Link href="/contacto" className="pac-cta">Reservar mi cita →</Link>
                   </div>
                 </div>
               </div>

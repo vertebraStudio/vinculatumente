@@ -1152,6 +1152,14 @@ footer {
 .pac-cta { display: inline-flex; align-items: center; padding: 10px 22px; background: var(--accent); color: #fff !important; border-radius: 50px; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none !important; transition: all 0.3s ease; }
 .pac-cta:hover { background: var(--primary); }
 
+/* Caja "¿Quieres que te acompañemos?" al final del post → página de terapia */
+.post-therapy-cta { margin-top: 50px; padding: 26px 28px; background: linear-gradient(135deg, #F4EAF2 0%, #FBF7FB 100%); border: 1px solid rgba(201,168,197,0.3); border-radius: 22px; display: flex; align-items: center; justify-content: space-between; gap: 18px 28px; flex-wrap: wrap; }
+.post-therapy-cta + .post-author-card { margin-top: 20px; }
+.ptc-title { font-family: var(--font-playfair), serif; font-size: 1.15rem; font-weight: 600; margin: 0 0 4px; color: var(--text); }
+.ptc-text { font-size: 0.92rem; line-height: 1.6; color: var(--text-muted); margin: 0; max-width: 460px; }
+.ptc-link { display: inline-flex; align-items: center; padding: 10px 22px; border: 1.5px solid var(--accent); color: var(--accent) !important; border-radius: 50px; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none !important; white-space: nowrap; transition: all 0.3s ease; }
+.ptc-link:hover { background: var(--accent); color: #fff !important; }
+
 .post-related { padding: 70px 5%; background: linear-gradient(180deg, #FBF7FB 0%, #F4EAF2 100%); }
 .post-related-title { font-family: var(--font-playfair), serif; font-size: 1.9rem; text-align: center; margin: 14px 0 36px; color: var(--text); }
 .post-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; max-width: 1080px; margin: 0 auto; }
