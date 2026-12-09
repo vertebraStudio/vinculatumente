@@ -2,6 +2,8 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { irAlInicioSiEstasEnLaHome } from './irAlInicio';
 import Image from 'next/image';
 
 // ============================================================
@@ -47,12 +49,14 @@ export default function Header({ solid = false }) {
   };
 
   const close = () => { setIsMenuOpen(false); setIsMobileDropdownOpen(false); setIsTalleresDropdownOpen(false); };
+  const pathname = usePathname();
+  const irAlInicio = (e) => { close(); irAlInicioSiEstasEnLaHome(e, pathname); };
 
   return (
     <header className={`header ${isScrolled || solid ? 'scrolled' : ''}`}>
       <div className="header-inner">
         <div className="logo">
-          <Link href="/" onClick={close} className="logo-link" aria-label="Vincula Tu Mente — Inicio">
+          <Link href="/" onClick={irAlInicio} className="logo-link" aria-label="Vincula Tu Mente — Inicio">
             <span className="logo-mark">
               <Image src="/media/vinculatumenteLogo.jpg" alt="Vincula Tu Mente — Psicología sanitaria y sexología" width={42} height={42} loading="eager" />
             </span>
@@ -65,7 +69,7 @@ export default function Header({ solid = false }) {
 
         <nav className={`nav ${isMenuOpen ? 'nav-open' : ''}`}>
           <ul>
-            <li><Link href="/" onClick={close}>Inicio</Link></li>
+            <li><Link href="/" onClick={irAlInicio}>Inicio</Link></li>
             <li><Link href="/equipo" onClick={close}>Equipo</Link></li>
             <li className={`has-dropdown ${isMobileDropdownOpen ? 'mobile-dropdown-open' : ''}`}>
               <Link href="/#terapias" className="dropdown-trigger" onClick={handleDropdownClick}>

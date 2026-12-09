@@ -1,6 +1,8 @@
 'use client';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { irAlInicioSiEstasEnLaHome } from './irAlInicio';
 
 // ============================================================
 // FOOTER — Sustituye todos los [PLACEHOLDER] con tus datos reales
@@ -9,6 +11,7 @@ import Link from 'next/link';
 // ============================================================
 
 export default function Footer() {
+  const pathname = usePathname();
   const BASE = process.env.NEXT_PUBLIC_BASE_PATH || '';
   return (
     <footer className="footer-global">
@@ -32,7 +35,7 @@ export default function Footer() {
           <div className="footer-nav-col">
             <h3 className="footer-title-styled">Web</h3>
             <ul className="footer-nav-links">
-              <li><Link href="/">Inicio</Link></li>
+              <li><Link href="/" onClick={(e) => irAlInicioSiEstasEnLaHome(e, pathname)}>Inicio</Link></li>
               <li><Link href="/equipo">Equipo</Link></li>
               <li><Link href="/#terapias">Terapia</Link></li>
               <li><Link href="/#compromiso">Cómo trabajamos</Link></li>
