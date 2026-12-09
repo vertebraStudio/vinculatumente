@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Política de Cookies | Vincula Tu Mente | María Villalba",
-  description: "Política de cookies del sitio web de María Villalba (Vincula Tu Mente), psicóloga y sexóloga. Información sobre los tipos de cookies utilizadas y cómo gestionarlas.",
+  description: "Política de cookies del sitio web de María Villalba (Vincula Tu Mente), psicóloga general sanitaria y sexóloga. Información sobre los tipos de cookies utilizadas y cómo gestionarlas.",
 };
 
 export default function CookiesPage() {

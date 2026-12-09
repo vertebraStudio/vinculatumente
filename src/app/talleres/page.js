@@ -4,7 +4,7 @@ import Footer from '@/components/Footer';
 
 export const metadata = {
   title: 'Talleres y Formación | Vincula Tu Mente | María Villalba',
-  description: 'Talleres y programas formativos para particulares, familias, centros educativos y empresas. Sexualidad, vínculos, salud mental, igualdad y bienestar emocional. María Villalba, psicóloga y sexóloga.',
+  description: 'Talleres y programas formativos para particulares, familias, centros educativos y empresas. Sexualidad, vínculos, salud mental, igualdad y bienestar emocional. María Villalba, psicóloga general sanitaria y sexóloga.',
   alternates: { canonical: 'https://vinculatumente.es/talleres' },
 };
 

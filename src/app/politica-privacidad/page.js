@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Política de Privacidad | Vincula Tu Mente | María Villalba",
-  description: "Política de privacidad del sitio web de María Villalba (Vincula Tu Mente), psicóloga y sexóloga. Información sobre el tratamiento de tus datos personales conforme al RGPD.",
+  description: "Política de privacidad del sitio web de María Villalba (Vincula Tu Mente), psicóloga general sanitaria y sexóloga. Información sobre el tratamiento de tus datos personales conforme al RGPD.",
 };
 
 export default function PrivacidadPage() {

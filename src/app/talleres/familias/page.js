@@ -2,7 +2,7 @@ import WorkshopProfileBody from '@/components/WorkshopProfileBody';
 
 export const metadata = {
   title: 'Talleres para Familias | Vincula Tu Mente | María Villalba',
-  description: 'Talleres para familias sobre sexualidad, vínculos, redes sociales y diversidad. María Villalba, psicóloga y sexóloga en Alcalá de Henares y online.',
+  description: 'Talleres para familias sobre sexualidad, vínculos, redes sociales y diversidad. María Villalba, psicóloga general sanitaria y sexóloga en Alcalá de Henares y online.',
   alternates: { canonical: 'https://vinculatumente.es/talleres/familias' },
 };
 

@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Aviso Legal | Vincula Tu Mente | María Villalba",
-  description: "Aviso legal del sitio web de María Villalba (Vincula Tu Mente), psicóloga y sexóloga colegiada. Información sobre la titular, condiciones de uso y responsabilidades.",
+  description: "Aviso legal del sitio web de María Villalba (Vincula Tu Mente), psicóloga general sanitaria y sexóloga colegiada. Información sobre la titular, condiciones de uso y responsabilidades.",
 };
 
 export default function AvisoLegalPage() {

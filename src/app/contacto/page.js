@@ -174,7 +174,7 @@ export default function ContactoPage() {
                   <Image src="/media/vinculatumenteLogo.jpg" alt="Vincula Tu Mente" width={52} height={52} style={{ width: '52px', height: '52px', borderRadius: '50%', objectFit: 'cover', flexShrink: 0, mixBlendMode: 'multiply' }} />
                   <div>
                     <p style={{ fontWeight: 600, fontSize: '0.95rem', color: 'var(--text)', margin: 0 }}>María Villalba</p>
-                    <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', margin: 0 }}>Psicóloga y sexóloga</p>
+                    <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', margin: 0 }}>Psicóloga General Sanitaria y sexóloga</p>
                   </div>
                 </div>
                 <hr style={{ border: 'none', borderTop: '1px solid #eee', marginBottom: '16px' }} />

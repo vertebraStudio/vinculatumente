@@ -63,7 +63,7 @@ export const metadata = {
         url: "/media/vinculatumenteLogo.jpg",
         width: 1600,
         height: 1600,
-        alt: "Vincula Tu Mente — María Villalba, psicóloga y sexóloga",
+        alt: "Vincula Tu Mente — Psicología sanitaria y sexología",
       },
     ],
   },

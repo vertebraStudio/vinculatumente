@@ -13,7 +13,7 @@ const equipo = [
   {
     slug: 'maria-villalba',
     name: 'María Villalba',
-    title: 'Psicóloga y Sexóloga',
+    title: 'Psicóloga General Sanitaria y sexóloga',
     colegiada: 'N.º Colegiada M-43581',
     photo: '/media/maria-profile-2.png',
     bio: 'Especializada en relaciones humanas, desarrollo infanto-juvenil, trauma y apego. Trabaja desde una perspectiva integradora, cercana y rigurosa, integrando la salud emocional y sexual como parte de un mismo bienestar.',

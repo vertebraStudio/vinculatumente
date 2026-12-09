@@ -77,7 +77,7 @@ export default async function PostPage({ params }) {
       '@type': 'Person',
       name: 'María Villalba',
       url: SITE_URL,
-      jobTitle: 'Psicóloga y Sexóloga',
+      jobTitle: 'Psicóloga General Sanitaria y sexóloga',
     },
     publisher: {
       '@type': 'Organization',
@@ -152,7 +152,7 @@ export default async function PostPage({ params }) {
                   <Image src="/media/vinculatumenteLogo.jpg" alt="Vincula Tu Mente" width={72} height={72} className="pac-avatar" />
                   <div>
                     <p className="pac-name">María Villalba</p>
-                    <p className="pac-role">Psicóloga y Sexóloga · Nº Col. M-43581</p>
+                    <p className="pac-role">Psicóloga General Sanitaria y sexóloga · Nº Col. M-43581</p>
                     <p className="pac-bio">
                       Acompaño en relaciones y vínculos, infanto-juvenil, trauma y apego y
                       sexología. Alcalá de Henares y online en toda España.

@@ -54,11 +54,11 @@ export default function Header({ solid = false }) {
         <div className="logo">
           <Link href="/" onClick={close} className="logo-link" aria-label="Vincula Tu Mente — Inicio">
             <span className="logo-mark">
-              <Image src="/media/vinculatumenteLogo.jpg" alt="Vincula Tu Mente — María Villalba, psicóloga y sexóloga" width={42} height={42} loading="eager" />
+              <Image src="/media/vinculatumenteLogo.jpg" alt="Vincula Tu Mente — Psicología sanitaria y sexología" width={42} height={42} loading="eager" />
             </span>
             <span className="logo-text">
               <span className="logo-name">Vincula Tu Mente</span>
-              <span className="logo-sub">Psicología y Sexología</span>
+              <span className="logo-sub">Psicología Sanitaria y Sexología</span>
             </span>
           </Link>
         </div>
