@@ -2,11 +2,13 @@ import PerfilProfesional from "@/components/PerfilProfesional";
 
 export const metadata = {
   title: 'José Carlos Expósito, Psicólogo y Sexólogo | Vincula Tu Mente',
-  description: 'José Carlos Expósito, psicólogo y sexólogo (M-43582). Educación afectivo-sexual y orientación educativa no sanitaria en Vincula Tu Mente, Alcalá de Henares.',
+  description: 'José Carlos Expósito, psicólogo y sexólogo (M-43582) en Vincula Tu Mente, Alcalá de Henares y online. Asesoramiento sexológico: relaciones, comunicación en pareja y bienestar sexual.',
   alternates: { canonical: 'https://vinculatumente.es/equipo/jose-carlos-exposito' },
 };
 
-// Alcance NO sanitario: sin botones de sesión ni de consulta.
+// Se presenta como sexólogo (relaciones y vínculos). Su primera consulta es
+// gratuita pero María no quiere publicitarlo. «Reservar sesión» va a Contacto
+// hasta que tenga su propio servicio en Bookings.
 const areasJoseCarlos = [
   {
     icon: 'shield',
@@ -49,7 +51,7 @@ const perfil = {
   foto: { src: '/media/jose-carlos-exposito-perfil.jpg', alt: 'José Carlos Expósito, psicólogo y sexólogo' },
   bio: [
     <>Soy <strong>psicólogo y sexólogo</strong>, con formación en sexualidad humana, relaciones afectivas y diferentes áreas de la psicología. Mi enfoque integra la escucha, el respeto a la diversidad y el conocimiento científico para favorecer una comprensión informada de la sexualidad y las relaciones.</>,
-    <>En Vincula Tu Mente participo en <strong>actividades de educación afectivo-sexual y orientación educativa no sanitaria</strong>, desde una perspectiva cercana y libre de juicios. Las consultas de evaluación y tratamiento psicológico sanitario son atendidas por profesionales habilitados.</>,
+    <>En Vincula Tu Mente ofrezco un espacio de <strong>orientación, información rigurosa y herramientas prácticas</strong> para resolver dudas, mejorar la comunicación erótica y potenciar el bienestar sexual y de pareja. Servicio de carácter educativo y de asesoramiento (no constituye tratamiento clínico ni sanitario).</>,
   ],
   accion: { href: '/contacto', label: 'Reservar sesión' },
   formacion: {
@@ -69,7 +71,7 @@ const perfil = {
   },
   cierre: {
     titulo: '¿Quieres empezar?',
-    texto: 'Reserva una primera consulta sin compromiso. Presencial en Alcalá de Henares u online desde cualquier punto de España.',
+    texto: 'Reserva tu sesión de asesoramiento sexológico. Presencial en Alcalá de Henares u online desde cualquier punto de España.',
     accion: { href: '/contacto', label: 'Reservar sesión' },
   },
 };

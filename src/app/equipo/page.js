@@ -26,8 +26,8 @@ const equipo = [
     colegiada: 'N.º Colegiado M-43582',
     photo: '/media/jose-carlos-exposito-perfil.jpg',
     photoPosition: 'center 5%', // su cabeza queda más arriba en la foto
-    bio: 'Participa en actividades de educación afectivo-sexual y orientación educativa no sanitaria, desde una perspectiva cercana y libre de juicios.',
-    especialidades: ['Educación afectivo-sexual', 'Orientación educativa', 'Talleres'],
+    bio: 'Sexólogo especializado en relaciones y vínculos. Orientación, información rigurosa y herramientas prácticas para resolver dudas, mejorar la comunicación erótica y potenciar el bienestar sexual y de pareja.',
+    especialidades: ['Sexología', 'Relaciones y vínculos', 'Bienestar sexual y de pareja'],
   },
 ];
 

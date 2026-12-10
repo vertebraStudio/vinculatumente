@@ -105,13 +105,14 @@ export default function RootLayout({ children }) {
     "areaServed": "ES",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Calle Senda de la Cultura, 7, 1B",
+      // Consulta en el centro de Grupo Personaliza (María atiende allí, no en su casa).
+      "streetAddress": "Calle Carabaña, 8",
       "postalCode": "28806",
       "addressLocality": "Alcalá de Henares",
       "addressRegion": "Madrid",
       "addressCountry": "ES"
     },
-    "hasMap": "https://www.google.com/maps/search/?api=1&query=Calle+Senda+de+la+Cultura+7%2C+28806+Alcal%C3%A1+de+Henares",
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Calle+Carabana+8%2C+28806+Alcal%C3%A1+de+Henares",
     "knowsAbout": [
       "Psicología", "Sexología", "Terapia de pareja",
       "Relaciones y vínculos", "Psicología infantojuvenil", "Trauma y apego", "EMDR"
