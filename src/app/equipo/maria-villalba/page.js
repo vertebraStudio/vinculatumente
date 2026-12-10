@@ -91,7 +91,7 @@ const perfil = {
   },
   cierre: {
     titulo: '¿Quieres empezar?',
-    texto: 'Reserva una primera consulta sin compromiso. Presencial en Alcalá de Henares u online desde cualquier punto de España.',
+    texto: 'Reserva tu primera sesión. Presencial en Alcalá de Henares u online desde cualquier punto de España.',
     accion: { href: '/contacto', label: 'Reservar sesión' },
   },
 };
