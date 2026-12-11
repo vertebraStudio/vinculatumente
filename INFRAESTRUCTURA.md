@@ -185,7 +185,12 @@ del proyecto es el **punto 2**, no mover el hosting a IONOS.
 
 ## 9. Accesos / cuentas implicadas
 
-- **GitHub:** `vertebraStudio/vinculatumente` (privado).
+- **GitHub:** `vertebraStudio/vinculatumente` (**público**, cuenta personal, no organización).
+  No contiene secretos. Ojo antes de pasarlo a privado: en Vercel Hobby los
+  repos privados exigen que el autor del commit sea el dueño del equipo, y los
+  commits del bot de Keystatic (los posts de María) podrían dejar de desplegar.
+  GitHub Pages no se usa: el workflow se borró en oct-2026 y Pages debe estar
+  desactivado en Settings → Pages.
 - **Vercel:** equipo `vertebraStudio`, proyecto `vinculatumente`.
 - **Keystatic Cloud:** equipo `Vincula tu mente`, proyecto `vincula-tu-mente/vinculatumente`
   (equipo propio de la clienta). El equipo `Vertebra Studio` queda para gestión interna.
