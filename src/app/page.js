@@ -47,8 +47,8 @@ export default async function Home() {
           <div className="container">
             <div className="terapia-intro-grid">
               <div className="therapy-text">
-                <span className="eyebrow eyebrow-section"><span className="eyebrow-line" /><span className="eyebrow-ic">{lineIcons.heart}</span> Psicología y Sexología</span>
-                <h2 className="section-title therapy-title">Áreas de intervención</h2>
+                <span className="eyebrow eyebrow-section"><span className="eyebrow-line" /><span className="eyebrow-ic">{lineIcons.heart}</span> Áreas de intervención</span>
+                <h2 className="section-title therapy-title">Psicología sanitaria y terapia en Alcalá de Henares</h2>
                 <p>Acompañamos a <strong>comprender, aceptar y vivir relaciones más sanas y conscientes</strong>, integrando lo emocional y lo sexual como parte de un mismo bienestar.</p>
                 <p>Cada proceso es único. Partimos de la historia y los objetivos de cada persona para diseñar un acompañamiento personalizado, con herramientas prácticas aplicables en la vida cotidiana.</p>
                 <p>Atención <strong>presencial en Alcalá de Henares</strong> y <strong>online</strong> desde cualquier punto de España, con la misma cercanía, rigor y confidencialidad.</p>
@@ -59,7 +59,6 @@ export default async function Home() {
                   ['Sesión individual',   '60 min'],
                   ['Terapia de pareja',   '60 min'],
                   ['Infanto-juvenil',     '45 – 60 min'],
-                  ['Primera consulta',    'sin compromiso'],
                 ].map(([name, dur]) => (
                   <div key={name} style={{ display:'flex', justifyContent:'space-between', alignItems:'center', padding:'10px 0', borderBottom:'1px solid rgba(201,168,197,0.15)' }}>
                     <span style={{ fontSize:'0.88rem', color:'var(--text)', fontWeight:500 }}>{name}</span>

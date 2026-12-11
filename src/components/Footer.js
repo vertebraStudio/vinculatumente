@@ -1,6 +1,8 @@
 'use client';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { irAlInicioSiEstasEnLaHome } from './irAlInicio';
 
 // ============================================================
 // FOOTER — Sustituye todos los [PLACEHOLDER] con tus datos reales
@@ -9,6 +11,7 @@ import Link from 'next/link';
 // ============================================================
 
 export default function Footer() {
+  const pathname = usePathname();
   const BASE = process.env.NEXT_PUBLIC_BASE_PATH || '';
   return (
     <footer className="footer-global">
@@ -16,8 +19,8 @@ export default function Footer() {
         <div className="footer-content">
           <div className="footer-brand">
             <p className="footer-wordmark">Vincula Tu Mente</p>
-            <p className="footer-tagline">Psicología y Sexología</p>
-            <p className="subtitle">Especialistas en psicología y sexología. Acompañamiento riguroso, cercano y confidencial.</p>
+            <p className="footer-tagline">Psicología Sanitaria y Sexología</p>
+            <p className="subtitle">Especialistas en psicología sanitaria y sexología. Acompañamiento riguroso, cercano y confidencial.</p>
             <p className="footer-location">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               Consulta presencial en Alcalá de Henares y sesiones online en toda España
@@ -32,9 +35,9 @@ export default function Footer() {
           <div className="footer-nav-col">
             <h3 className="footer-title-styled">Web</h3>
             <ul className="footer-nav-links">
-              <li><Link href="/">Inicio</Link></li>
+              <li><Link href="/" onClick={(e) => irAlInicioSiEstasEnLaHome(e, pathname)}>Inicio</Link></li>
               <li><Link href="/equipo">Equipo</Link></li>
-              <li><Link href="/#terapias">Sesiones</Link></li>
+              <li><Link href="/#terapias">Terapia</Link></li>
               <li><Link href="/#compromiso">Cómo trabajamos</Link></li>
               <li><Link href="/talleres">Talleres</Link></li>
               <li><Link href="/blog">Blog</Link></li>
@@ -78,7 +81,7 @@ export default function Footer() {
         <div className="footer-bottom">
           <div className="footer-bottom-flex">
             <p>© {new Date().getFullYear()} Vincula Tu Mente — María Villalba López. Todos los derechos reservados.</p>
-            <p className="credit-text">Psicóloga y sexóloga en Alcalá de Henares y online en toda España</p>
+            <p className="credit-text">Psicología sanitaria y sexología en Alcalá de Henares y online en toda España</p>
             <p className="credit-text">
               Diseño y desarrollo web por{" "}
               <a href="https://vertebrastudio.es" target="_blank" rel="noopener noreferrer" className="credit-link vertebra-credit-link">

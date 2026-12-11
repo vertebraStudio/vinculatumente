@@ -43,7 +43,7 @@ export default function HomeHero() {
       {/* Contenido centrado */}
       <div className="hero-center">
         <span className="hero-eyebrow">
-          <span className="eb-line" /> <span className="eb-heart">♡</span> Psicología · Sexología · Bienestar Emocional
+          <span className="eb-line" /> <span className="eb-heart">♡</span> Psicología sanitaria · Terapia · Sexología
         </span>
 
         <h1 className="hero-title">
@@ -64,7 +64,7 @@ export default function HomeHero() {
         </div>
 
         <div className="hero-meta">
-          <span>Consulta presencial en <strong>Alcalá de Henares</strong> y sesiones <strong>online</strong> en toda España</span>
+          <span>Terapia psicológica presencial en <strong>Alcalá de Henares</strong> y <strong>online</strong> en toda España</span>
           <span className="meta-dot">·</span>
           <span>Col. <strong>M-43581</strong></span>
         </div>

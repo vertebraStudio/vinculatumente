@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Aviso Legal | Vincula Tu Mente | María Villalba",
-  description: "Aviso legal del sitio web de María Villalba (Vincula Tu Mente), psicóloga y sexóloga colegiada. Información sobre la titular, condiciones de uso y responsabilidades.",
+  description: "Aviso legal del sitio web de María Villalba (Vincula Tu Mente), psicóloga general sanitaria y sexóloga colegiada. Información sobre la titular, condiciones de uso y responsabilidades.",
 };
 
 export default function AvisoLegalPage() {
@@ -29,7 +29,7 @@ export default function AvisoLegalPage() {
                 <LegalTable rows={[
                   ["Titular", "María Villalba López"],
                   ["N.I.F.", "41618060C"],
-                  ["Número de colegiada", "M-43581 — Colegio Oficial de Psicólogos de Madrid"],
+                  ["Número de colegiada", "M-43581 — Colegio Oficial de la Psicología de Madrid"],
                   ["Domicilio profesional", "Calle Senda de la Cultura, 7 – 1B, 28806, Alcalá de Henares (Madrid)"],
                   ["Teléfono", "+34 604 80 72 00"],
                   ["Correo electrónico", "info@vinculatumente.com"],

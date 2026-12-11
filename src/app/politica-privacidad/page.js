@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Política de Privacidad | Vincula Tu Mente | María Villalba",
-  description: "Política de privacidad del sitio web de María Villalba (Vincula Tu Mente), psicóloga y sexóloga. Información sobre el tratamiento de tus datos personales conforme al RGPD.",
+  description: "Política de privacidad del sitio web de María Villalba (Vincula Tu Mente), psicóloga general sanitaria y sexóloga. Información sobre el tratamiento de tus datos personales conforme al RGPD.",
 };
 
 export default function PrivacidadPage() {
@@ -29,7 +29,7 @@ export default function PrivacidadPage() {
                 <LegalTable rows={[
                   ["Responsable", "María Villalba López"],
                   ["N.I.F.", "41618060C"],
-                  ["Nº Colegiada", "M-43581 — Colegio Oficial de Psicólogos de Madrid"],
+                  ["Nº Colegiada", "M-43581 — Colegio Oficial de la Psicología de Madrid"],
                   ["Domicilio profesional", "Calle Senda de la Cultura, 7 – 1B, 28806, Alcalá de Henares (Madrid)"],
                   ["Correo electrónico", "info@vinculatumente.com"],
                   ["Teléfono", "+34 604 80 72 00"],

@@ -158,7 +158,7 @@ export default function WorkshopProfileBody({ profile, workshops, workshopGroups
                     <Image src="/media/vinculatumenteLogo.jpg" alt="Vincula Tu Mente" width={54} height={54} className="wkp-avatar" />
                     <div>
                       <p className="wkp-card-name">María Villalba</p>
-                      <p className="wkp-card-role">Psicóloga y sexóloga</p>
+                      <p className="wkp-card-role">Psicóloga General Sanitaria y sexóloga</p>
                     </div>
                   </div>
                   <div className="wkp-card-body">

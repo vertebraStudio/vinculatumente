@@ -81,7 +81,7 @@ export default function TherapyBody({ introTitle, introParas = [], senales = [],
               <Image src="/media/vinculatumenteLogo.jpg" alt="Vincula Tu Mente" width={54} height={54} className="ty-avatar" />
               <div>
                 <p className="ty-name">María Villalba</p>
-                <p className="ty-role">Psicóloga y sexóloga</p>
+                <p className="ty-role">Psicóloga General Sanitaria y sexóloga</p>
               </div>
             </div>
             <div className="ty-card-body">

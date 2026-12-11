@@ -4,7 +4,7 @@ import TherapyHero from "@/components/TherapyHero";
 import TherapyBody from "@/components/TherapyBody";
 
 export const metadata = {
-  title: "Psicología infanto-juvenil | Vincula Tu Mente | Alcalá de Henares",
+  title: "Psicóloga infantil y juvenil en Alcalá de Henares | Vincula Tu Mente",
   description: "Psicología infantil y juvenil en Alcalá de Henares y online. Apoyo emocional y terapéutico para niñas, niños y adolescentes con María Villalba.",
 };
 
@@ -50,7 +50,8 @@ export default function InfantoJuvenilPage() {
           herramientas={herramientas}
           ctaNote="Sesiones presenciales en Alcalá de Henares y acompañamiento online cuando sea adecuado para la edad y el caso."
           precios={[
-            ["Sesión individual", "1h", "50 €"],
+            ["Sesión individual", "1h", "65 €"],
+            ["Bono de sesiones", "1h", "A consultar"],
           ]}
         />
       </main>

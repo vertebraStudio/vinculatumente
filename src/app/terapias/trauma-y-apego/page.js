@@ -4,7 +4,7 @@ import TherapyHero from "@/components/TherapyHero";
 import TherapyBody from "@/components/TherapyBody";
 
 export const metadata = {
-  title: "Trauma y apego · EMDR | Vincula Tu Mente | Alcalá de Henares",
+  title: "Terapia de trauma y apego con EMDR en Alcalá de Henares | Vincula Tu Mente",
   description: "Terapia de trauma y apego con EMDR en Alcalá de Henares y online. Sana heridas, regula tus emociones y construye apegos seguros con María Villalba.",
 };
 
@@ -50,7 +50,8 @@ export default function TraumaApegoPage() {
           herramientas={herramientas}
           ctaNote="Trabajo presencial en Alcalá de Henares y online en toda España, valorando la modalidad más adecuada según el proceso terapéutico."
           precios={[
-            ["Sesión individual", "1h", "50 €"],
+            ["Sesión individual", "1h", "65 €"],
+            ["Bono de sesiones", "1h", "A consultar"],
           ]}
         />
       </main>

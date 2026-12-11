@@ -5,7 +5,7 @@ import Image from 'next/image';
 
 export const metadata = {
   title: 'Equipo | Vincula Tu Mente',
-  description: 'Conoce al equipo de Vincula Tu Mente: profesionales especializados en psicología y sexología. María Villalba, psicóloga y sexóloga colegiada en Alcalá de Henares y online.',
+  description: 'Conoce al equipo de Vincula Tu Mente: María Villalba, psicóloga general sanitaria y sexóloga, y José Carlos Expósito, psicólogo y sexólogo. Alcalá de Henares y online.',
   alternates: { canonical: 'https://vinculatumente.es/equipo' },
 };
 
@@ -13,11 +13,21 @@ const equipo = [
   {
     slug: 'maria-villalba',
     name: 'María Villalba',
-    title: 'Psicóloga y Sexóloga',
+    title: 'Psicóloga General Sanitaria y sexóloga',
     colegiada: 'N.º Colegiada M-43581',
-    photo: '/media/maria-profile-2.png',
-    bio: 'Especializada en relaciones humanas, desarrollo infanto-juvenil, trauma y apego. Trabaja desde una perspectiva integradora, cercana y rigurosa, integrando la salud emocional y sexual como parte de un mismo bienestar.',
-    especialidades: ['Sexología y Terapia de Pareja', 'Trauma y EMDR', 'Salud Mental Clínica', 'Diversidad LGTBI+', 'Psicología Laboral'],
+    photo: '/media/maria-villalba-perfil.jpg',
+    bio: 'Acompaña a personas adultas, parejas, niñas, niños y adolescentes desde una perspectiva integradora, cercana y basada en el conocimiento científico.',
+    especialidades: ['Ansiedad y gestión emocional', 'Relaciones y vínculos', 'Trauma y EMDR', 'Sexología y terapia de pareja', 'Diversidad LGTBI+'],
+  },
+  {
+    slug: 'jose-carlos-exposito',
+    name: 'José Carlos Expósito',
+    title: 'Psicólogo y sexólogo',
+    colegiada: 'N.º Colegiado M-43582',
+    photo: '/media/jose-carlos-exposito-perfil.jpg',
+    photoPosition: 'center 5%', // su cabeza queda más arriba en la foto
+    bio: 'Sexólogo especializado en relaciones y vínculos. Orientación, información rigurosa y herramientas prácticas para resolver dudas, mejorar la comunicación erótica y potenciar el bienestar sexual y de pareja.',
+    especialidades: ['Sexología', 'Relaciones y vínculos', 'Bienestar sexual y de pareja'],
   },
 ];
 
@@ -49,7 +59,7 @@ export default function EquipoPage() {
                       src={p.photo}
                       alt={p.name}
                       fill
-                      style={{ objectFit: 'cover', objectPosition: 'center 20%' }}
+                      style={{ objectFit: 'cover', objectPosition: p.photoPosition || 'center 20%' }}
                       sizes="(max-width: 600px) 100vw, 420px"
                     />
                   </div>

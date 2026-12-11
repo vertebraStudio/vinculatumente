@@ -13,7 +13,7 @@ function normalize(str) {
 export const metadata = {
   title: 'Blog | Vincula Tu Mente | María Villalba',
   description:
-    'Artículos y reflexiones sobre relaciones y vínculos, infanto-juvenil, trauma y apego, sexología y bienestar emocional, por María Villalba — psicóloga y sexóloga.',
+    'Artículos y reflexiones sobre relaciones y vínculos, infanto-juvenil, trauma y apego, sexología y bienestar emocional, por María Villalba — psicóloga general sanitaria y sexóloga.',
   alternates: { canonical: 'https://vinculatumente.es/blog' },
   openGraph: {
     title: 'Blog | Vincula Tu Mente',

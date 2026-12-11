@@ -5,8 +5,8 @@ import ContactBooking from "./ContactBooking";
 import Image from "next/image";
 
 export const metadata = {
-  title: "Contacto | Vincula Tu Mente | Psicóloga y Sexóloga en Alcalá de Henares y Online",
-  description: "Contacta con María Villalba, psicóloga y sexóloga en Alcalá de Henares y online. Reserva tu primera cita o resuelve tus dudas por WhatsApp, teléfono o email.",
+  title: "Contacto y citas | Psicóloga en Alcalá de Henares y online | Vincula Tu Mente",
+  description: "Pide tu cita con María Villalba, psicóloga general sanitaria y sexóloga en Alcalá de Henares y online. Reserva online o escríbenos por WhatsApp, teléfono o email.",
 };
 
 export default function ContactoPage() {
@@ -174,7 +174,7 @@ export default function ContactoPage() {
                   <Image src="/media/vinculatumenteLogo.jpg" alt="Vincula Tu Mente" width={52} height={52} style={{ width: '52px', height: '52px', borderRadius: '50%', objectFit: 'cover', flexShrink: 0, mixBlendMode: 'multiply' }} />
                   <div>
                     <p style={{ fontWeight: 600, fontSize: '0.95rem', color: 'var(--text)', margin: 0 }}>María Villalba</p>
-                    <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', margin: 0 }}>Psicóloga y sexóloga</p>
+                    <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', margin: 0 }}>Psicóloga General Sanitaria y sexóloga</p>
                   </div>
                 </div>
                 <hr style={{ border: 'none', borderTop: '1px solid #eee', marginBottom: '16px' }} />
@@ -195,7 +195,8 @@ export default function ContactoPage() {
                   </div>
                   <div>
                     <p style={{ fontWeight: 600, fontSize: '0.9rem', color: 'var(--text)', margin: '0 0 2px' }}>Ubicación</p>
-                    <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.6 }}>Alcalá de Henares, Madrid · Online en toda España</p>
+                    <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.6 }}>Calle Carabaña, 8, 28806 Alcalá de Henares (Madrid) · Online en toda España</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Calle+Carabana+8%2C+28806+Alcal%C3%A1+de+Henares" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', marginTop: '6px', fontSize: '0.8rem', fontWeight: 600, color: 'var(--accent)', textDecoration: 'none' }}>Cómo llegar →</a>
                   </div>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
