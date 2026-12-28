@@ -28,7 +28,7 @@ export default function TherapyHero({ category, title, titleEm, desc, photo, phI
         aria-label={phLabel}
       >
         {/* next/image y no background-image: así Vercel la redimensiona y
-            la sirve en WebP/AVIF (el original de Adultos pesa 4,6 MB). */}
+            la sirve en WebP/AVIF. */}
         {photo && (
           <Image src={photo} alt="" fill priority sizes="(max-width: 860px) 360px, 52vw" style={{ objectFit: 'cover' }} />
         )}
