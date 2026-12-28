@@ -30,7 +30,8 @@ stack, el diseño y el árbol de ficheros).
 ## 2. Flujo de despliegue
 
 1. Se hace `git push` a la rama `main` del repo `vertebraStudio/vinculatumente`.
-2. Vercel detecta el push y ejecuta `next build`.
+2. Vercel detecta el push, aligera las fotos del blog (ver §7) y ejecuta
+   `next build`.
 3. Si el build pasa, publica automáticamente en producción (`vinculatumente.es`).
 4. Cada rama/PR genera además un *preview deployment* con URL propia.
 
@@ -158,8 +159,16 @@ npm run dev        # http://localhost:3000
   publicada, con la carpeta `public` entera, así que cada foto pesada cuenta
   una vez por publicación. En dic-2026 se redujeron las de más de 0,5 MB (la
   carpeta pasó de 110 a 21 MB). Al añadir una a mano: JPEG de calidad 82 y,
-  como mucho, 2000 px de ancho si es horizontal o 1600 px si es vertical. Las
-  que se suben desde el CMS entran con su peso original.
+  como mucho, 2000 px de ancho si es horizontal o 1600 px si es vertical.
+- **Las fotos que se suben desde el CMS se aligeran solas al publicar.**
+  `vercel.json` hace que Vercel ejecute `scripts/comprimir-fotos.mjs` antes de
+  compilar: pasa a esas mismas medidas los JPEG de más de 0,5 MB de
+  `public/media/blog`. Solo cambia la copia que se publica: el repo y el CMS
+  conservan la original, y `npm run build` en local no toca nada. Si el guion
+  falla, la web se publica igual con las fotos originales; el detalle sale en
+  el registro de compilación de Vercel. Cada foto pesada añade unos 0,3 s a
+  cada publicación: si algún día se nota, basta con ejecutarlo una vez en local
+  y subir las fotos ya reducidas.
 - **Posts borrados/renombrados → `redirects()` en `next.config.js`.** Si se
   borra o se cambia el slug de un post ya publicado, añadir ahí la redirección
   al post vigente para no dejar un 404.
